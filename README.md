@@ -1,8 +1,8 @@
 # Golden Hour at the Kitchen Table
 
-![competition](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e.svg)
-![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/yodalef/jadore-perfumery-v2-20261222/rank.svg)
-![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/yodalef/jadore-perfumery-v2-20261222/reward.svg)
+[![make.fun](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e)
+[![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/yodalef/jadore-perfumery-v2-20261222/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/leaderboard)
+[![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/yodalef/jadore-perfumery-v2-20261222/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e)
 
 A beginner-friendly kitchen perfumery recipe inspired by J'adore: bright
 pear, mandarin and bergamot over a jasmine-led white-flower heart, settling
